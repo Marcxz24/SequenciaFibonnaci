@@ -14,3 +14,4 @@ C:\Users\Administrador\Documents\Estudos de Programação CSharp\SequenciaFibona
 C:\Users\Administrador\Documents\Estudos de Programação CSharp\SequenciaFibonacci\SequenciaFibonacci\obj\Debug\net8.0-windows\SequenciaFibonacci.pdb
 C:\Users\Administrador\Documents\Estudos de Programação CSharp\SequenciaFibonacci\SequenciaFibonacci\obj\Debug\net8.0-windows\SequenciaFibonacci.genruntimeconfig.cache
 C:\Users\Administrador\Documents\Estudos de Programação CSharp\SequenciaFibonacci\SequenciaFibonacci\obj\Debug\net8.0-windows\ref\SequenciaFibonacci.dll
+C:\Users\Administrador\Documents\Estudos de Programação CSharp\SequenciaFibonacci\SequenciaFibonacci\obj\Debug\net8.0-windows\SequenciaFibonacci.sourcelink.json

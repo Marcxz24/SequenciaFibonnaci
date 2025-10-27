@@ -20,15 +20,19 @@ namespace SequenciaFibonacci
 
         private void btnVerSequencia_Click(object sender, EventArgs e)
         {
-            try
+            listSequenciaFibonacci.Items.Clear();
+
+            int PrimeiroNumero = 0;
+            int SegundoNumero = 1;
+            int Soma = 0;
+
+            if (int.TryParse(txtValorSequencia.Text, out int contador) && contador > 0)
             {
-                listSequenciaFibonacci.Items.Clear();
-
-                int PrimeiroNumero = 0;
-                int SegundoNumero = 1;
-                int Soma = 0;
-
-                if (int.TryParse(txtValorSequencia.Text, out int contador) && contador > 0)
+                if (contador == 1)
+                {
+                    listSequenciaFibonacci.Items.Add(PrimeiroNumero);
+                }
+                else
                 {
                     listSequenciaFibonacci.Items.Add(PrimeiroNumero);
                     listSequenciaFibonacci.Items.Add(SegundoNumero);
@@ -43,16 +47,11 @@ namespace SequenciaFibonacci
 
                         listSequenciaFibonacci.Items.Add(Soma);
                     }
-
-                }
-                else
-                {
-                    MessageBox.Show("Digite Números de Sequência maior que '0'", "Erro de Valor", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 }
             }
-            catch (Exception)
+            else
             {
-                MessageBox.Show("Digite apenas números válidos", "Erro De Digitação", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show("Digite Números de Sequência maior que '0'", "Erro de Valor", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
 
@@ -60,6 +59,7 @@ namespace SequenciaFibonacci
         {
             txtValorSequencia.Clear();
             listSequenciaFibonacci.Items.Clear();
+            txtValorSequencia.Focus();
         }
     }
 }
